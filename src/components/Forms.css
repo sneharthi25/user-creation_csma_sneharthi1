@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2,#6dd5ed);
+    background-size:300% 300%;
+    animation:gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+.container{
+    width:420px;
+    padding:35px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:0 8px 30px rgba(0,0,0,0.25);
+    text-align:center;
+    color:#fff;
+    animation:fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.container h2{
+    font-size:30px;
+    margin-bottom:25px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+input{
+    width:100%;
+    padding:14px 18px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+    background:rgba(255,255,255,0.9);
+    color:#333;
+    transition:0.3s;
+}
+
+input::placeholder{
+    color:#666;
+}
+
+input:focus{
+    transform:scale(1.03);
+    box-shadow:0 0 12px rgba(255,255,255,0.8);
+}
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#ff512f,#dd2476);
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(221,36,118,.4);
+}
+
+button:active{
+    transform:scale(0.97);
+}
+
+h3{
+    margin-top:30px;
+    margin-bottom:15px;
+    font-size:22px;
+    color:#ffe082;
+}
+
+p{
+    background:rgba(255,255,255,0.15);
+    padding:12px;
+    margin:10px 0;
+    border-radius:10px;
+    text-align:left;
+    font-size:16px;
+}
+
+p b{
+    color:#fff176;
+}
+
+@media(max-width:500px){
+
+.container{
+    width:92%;
+    padding:25px;
+}
+
+.container h2{
+    font-size:26px;
+}
+
+button{
+    font-size:16px;
+}
+
+}
