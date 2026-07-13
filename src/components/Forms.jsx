@@ -11,7 +11,7 @@ function Form() {
     const user = { name, email, age: Number(age) };
 
     try {
-      const response = await fetch("https://user-creation-backend.onrender.com", {
+      const response = await fetch("https://user-creation-backend.onrender.com/api/users", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(user),
